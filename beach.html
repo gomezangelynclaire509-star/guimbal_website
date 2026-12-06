@@ -1,0 +1,270 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beach Resort — Guimbal</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f8f0dc;
+            font-family: Arial, Helvetica, sans-serif;
+			max-width: 900px;
+            margin: 0 auto;
+            padding: 30px 25px;
+            color: #000000;
+            line-height: 1.6;
+        }
+
+        h1 {
+		    font-family: Georgia, "Times New Roman", serif;
+			text-align: center;
+            font-size: 34px;
+            color: #5a3e1b;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+       nav {
+            text-align: center;
+            margin: 12px 0 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #d4a574;
+        }
+
+        nav a {
+            color: #8b5a2b;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 17px;
+            font-weight: bold;
+        }
+		
+        h2 {
+            text-align: center;
+            font-size: 28px;
+            color: #5a3e1b;
+            margin: 35px 0 18px;
+            font-weight: bold;
+        }
+        
+
+       
+        .beach-item {
+            margin-bottom: 55px;
+            padding: 28px;
+            background-color: rgba(255, 255, 255, 0.55);
+            border-radius: 14px;
+            border: 1px solid #e0d0b5;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .beach-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, #8b5a2b, #c4a77d);
+border-radius: 4px;
+        }
+
+        .beach-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(90, 62, 27, 0.15);
+            border-color: #c4a77d;
+        }
+
+         h3 {
+            font-size: 20px;
+            color: #5a3e1b;
+            margin: 30px 0 12px;
+        }
+
+
+        h3 span {
+            background: linear-gradient(135deg, #8b5a2b, #a67c52);
+            color: #fff;
+            font-size: 14px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-right: 12px;
+            box-shadow: 0 2px 5px rgba(139, 90, 43, 0.2);
+        }
+
+        .location {
+            font-size: 15px;
+            font-style: italic;
+            color: #8b5a2b;
+            margin-bottom: 15px;
+            padding-left: 2px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+
+        .image-container {
+            overflow: hidden;
+            border-radius: 10px;
+            border: 4px solid #c4a77d;
+            margin: 15px 0 5px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+            position: relative;
+        }
+
+        .image-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(255,255,255,0) 60%, rgba(196, 167, 125, 0.08));
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.6s ease, filter 0.4s ease;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.06);
+            filter: brightness(1.05);
+}
+
+
+        .divider {
+            text-align: center;
+            margin: 40px 0;
+            color: #c4a77d;
+            font-size: 20px;
+            letter-spacing: 10px;
+        }
+		
+		.border-line {
+		      border-top: 2px solid #d4a574; 
+              margin-top: 40px;	}		  
+         .footer {
+            text-align: center;
+            font-size: 15px;
+			color: #00000;
+        }
+
+      
+           
+    </style>
+</head>
+<body>
+
+    <h1>The Beach Resort of Guimbal</h1>
+<nav>
+        <a href="index.html">Home</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="history.html">History</a> |    
+        <a href="beach.html">Beach Resort</a> |
+        <a href="about.html">About Us</a>
+    </nav>
+
+    <h2>Discover the Shores of Guimbal</h2>
+	
+	<br><br>
+    
+    <!-- 1. Baras Beach -->
+    <div class="beach-item">
+        <h3><span>01</span> Baras Beach</h3>
+        <div class="location">📍 Philippines, Western Visayas, Guimbal</div>
+        <p>Baras Beach offers a quiet and peaceful coastal escape. It's also a serene and tranquil destination in Guimbal, Philippines. It boasts fine, creamy sand and offers a peaceful escape from daily life. Known for its breathtaking sunsets, the beach is ideal for relaxing strolls and offers a cozy atmosphere. However, it lacks extensive amenities, making it less crowded and perfect for those seeking solitude. One of the unique aspects of Baras Beach is its relative obscurity, which has helped preserve its natural beauty. This seclusion strengthens the bond between regular visitors and locals, creating a warm community atmosphere that adds to its charm. The nearby area is rich in history and culture, with attractions like the Guimbal Plaza and Guimbal Church, offering insights into the region's heritage.</p>
+<div class="image-container">
+            <img src="baras beach.jpeg" alt="Baras Beach">
+        </div>
+        
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- 2. Bantayan Beach -->
+    <div class="beach-item">
+        <h3><span>02</span> Bantayan Beach</h3>
+        <div class="location">📍 Philippines, Western Visayas, Guimbal</div>
+        <p>Bantayan Beach in Guimbal, Western Visayas, Philippines, offers a serene and picturesque getaway with its long boulevards and scenic views. The beach is suitable for swimming, though it's known to have jellyfish at times. It's a popular spot for family and friends to gather and enjoy the peaceful atmosphere. The beach area features a clean environment, making it perfect for relaxation and casual gatherings. Its proximity to century-old landmarks adds a touch of history to the experience. Overall, Bantayan Beach is an ideal place to enjoy the beauty of nature with loved ones, offering a tranquil and refreshing ambiance.</p>
+<div class="image-container">
+            <img src="bantayan.jpeg" alt="Bantayan Beach">
+        </div>
+       
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- 3. Bato Bukay Beach Resort -->
+    <div class="beach-item">
+        <h3><span>03</span> Bato Bukay Beach Resort</h3>
+        <div class="location">📍 Philippines, Western Visayas, Guimbal</div>
+        <p>Bato Bukay is a serene beach located in Guimbal, Iloilo, Philippines, offering a unique coastal experience with its tranquil atmosphere. It boasts light brown to golden sand complementing the azure waters of the Panay Gulf, providing a picturesque setting for relaxation and recreation. The beach provides a quiet environment perfect for family gatherings or solo travelers looking to unwind in nature. Its proximity to other tourist spots in Guimbal such as historical sites and local attractions makes it an excellent stopover or base for explorers.</p>
+        <div class="image-container">
+<img src="batobukay.jpg" alt="Bato Bukay Beach Resort">
+        </div>
+        <p class="caption">— Bato Bukay Beach Resort sunset —</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- 4. Evelyn's Beach Resort -->
+    <div class="beach-item">
+        <h3><span>04</span> Evelyn's Beach Resort</h3>
+        <div class="location">📍 Philippines, Western Visayas, Guimbal</div>
+        <p>Evelyn's Beach offers a serene and idyllic getaway. This coastal gem is known for its extensive shoreline, providing ample space for relaxation and leisure. Situated about an hour's drive southwest from Iloilo City, it offers an accessible yet peaceful escape from urban life. The area is rich in natural beauty, with open spaces perfect for picnics or sunset viewing. While it offers a quiet beachfront experience, the nearby town provides easy access to local cuisine and cultural attractions. It is well-suited for families, couples, and solo travelers alike — a place where nature lovers can appreciate scenic views and tranquility.</p>
+<div class="image-container">
+            <img src="evelyns.jpg" alt="Evelyn's Beach Resort">
+        </div>
+        <p class="caption">— Evelyn's Beach Resort —</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- 5. Laciport Beach Resort -->
+    <div class="beach-item">
+        <h3><span>05</span> Laciport Beach Resort</h3>
+        <div class="location">📍 Philippines, Western Visayas, Guimbal</div>
+        <p>Laciport Beach Resort nestled in Guimbal, Iloilo, offers a serene escape with its stunning coastline and captivating golden sand. Visitors can enjoy leisurely beach strolls, volleyball matches, sunbathing, or building sandcastles. Despite its tranquil atmosphere, amenities are modest making it ideal for those seeking an undisturbed, authentic beach experience. The vicinity is home to various restaurants and hotels catering to different tastes. Its proximity to Guimbal town ensures easy access to local culture, dining, and heritage sites.</p>
+        <div class="image-container">
+<img src="Laciport Beach Resort.jpg" alt="LacipLaciport Beach Resort.jpegort Beach Resort">
+        </div>
+       
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- 6. Tessie Beach Resort -->
+    <div class="beach-item">
+        <h3><span>06</span> Tessie Beach Resort</h3>
+        <div class="location">📍 Philippines, Western Visayas, Guimbal</div>
+        <p>Tessie Beach is a serene coastal destination offering a tranquil experience amidst the vibrant culture of Iloilo. The area is known for stunning beaches and scenic views, perfect for relaxation and leisure. Visitors can enjoy fresh local seafood and a variety of dining options nearby. The beach vicinity is dotted with resorts and hotels ensuring a comfortable stay. Swimming and water sports are popular activities here, and the friendly local community plus rich cultural heritage make it an ideal place to explore and unwind.</p>
+        <div class="image-container">
+            <img src="Tessie.jpg" alt="Tessie Beach Resort">
+        </div>
+        
+    </div>
+	
+
+    <div class="border-line"></div>
+    <div class="footer">
+        <p>Author: Angelyn Claire Gomez<br>
+        Place: Guimbal, Iloilo, Philippines<br>
+        Year: 2026</p>
+        <p>&copy; 2026 Guimbal Website. All Rights Reserved.</p>
+    </div>
+
+</body>
+</html>

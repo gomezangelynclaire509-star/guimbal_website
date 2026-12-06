@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery — Guimbal</title>
+    <style>
+	body {
+            background-color: #f8f0dc;
+            font-family: Arial, Helvetica, sans-serif;
+			max-width: 900px;
+            margin: 0 auto;
+            padding: 30px 25px;
+            color: #000000;
+            line-height: 1.6;
+        }
+
+        h1 {
+		    font-family: Georgia, "Times New Roman", serif;
+			text-align: center;
+            font-size: 34px;
+            color: #5a3e1b;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        nav {
+            text-align: center;
+            margin: 12px 0 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #d4a574;
+        }
+
+        nav a {
+            color: #8b5a2b;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 28px;
+            color: #5a3e1b;
+            margin: 35px 0 18px;
+            font-weight: bold;
+        }
+        
+
+        .gallery-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .gallery-img {
+            width: 32%;
+            height: auto;
+            border: 3px solid #d4a574;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-img.enlarged {
+            width: 80%;
+            transform: scale(1.1);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .gallery-row.smaller .gallery-img:not(.enlarged) {
+            width: 15%;
+            opacity: 0.6;
+        }
+
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #d4a574;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+<h1>Scenery Gallery of Beautiful Guimbal</h1>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="history.html">History</a> |
+        <a href="beach.html">Beach Resort</a> |
+        <a href="about.html">About Us</a>
+    </nav>
+
+    <h2>Discover of Guimbal Gallery</h2>
+
+    <!-- Row 1 -->
+    <div class="gallery-row">
+        <img class="gallery-img" src="guimbal1.jpg" alt="Guimbal Scenery" onclick="toggleImage(this)">
+        <img class="gallery-img" src="baras beach.jpeg" alt="Guimbal Arch" onclick="toggleImage(this)">
+        <img class="gallery-img" src="plaza4.jpg" alt="St. Nicholas Church" onclick="toggleImage(this)">
+    </div>
+
+    <!-- Row 2 -->
+    <div class="gallery-row">
+        <img class="gallery-img" src="basketball.jpg" alt="Old Stone Fort" onclick="toggleImage(this)">
+        <img class="gallery-img" src="plaza.jpg" alt="Guimbal Plaza" onclick="toggleImage(this)">
+        <img class="gallery-img" src="vanishingmansion.jpg" alt="Park View" onclick="toggleImage(this)">
+</div>
+
+    <!-- Row 3 -->
+    <div class="gallery-row">
+        <img class="gallery-img" src="bantayan.jpeg" alt="Our Lady Statue" onclick="toggleImage(this)">
+        <img class="gallery-img" src="guimbalchurch.jpg" alt="Hanging Bridge" onclick="toggleImage(this)">
+        <img class="gallery-img" src="racsos.jpg" alt="Sports Complex" onclick="toggleImage(this)">
+    </div>
+
+    <!-- Row 4 -->
+    <div class="gallery-row">
+        <img class="gallery-img" src="guimbal5.jpg" alt="Coastal View" onclick="toggleImage(this)">
+        <img class="gallery-img" src="dike.jpg" alt="Beach" onclick="toggleImage(this)">
+        <img class="gallery-img" src="bantayan1.jpg" alt="Sunset Beach" onclick="toggleImage(this)">
+    </div>
+
+    <!-- Row 5 -->
+    <div class="gallery-row">
+        <img class="gallery-img" src="plaza2.jpg" alt="Sunset Shore" onclick="toggleImage(this)">
+        <img class="gallery-img" src="guimbal1.jpg" alt="Coastal Building" onclick="toggleImage(this)">
+        <img class="gallery-img" src="batobukay.jpg" alt="Breakwater" onclick="toggleImage(this)">
+    </div>
+	
+	<!-- Row 6 -->
+    <div class="gallery-row">
+        <img class="gallery-img" src="plaza.jpg" alt="Sunset Shore" onclick="toggleImage(this)">
+        <img class="gallery-img" src="Evelyns.jpg" alt="Coastal Building" onclick="toggleImage(this)">
+        <img class="gallery-img" src="guimbal2.jpg" alt="Breakwater" onclick="toggleImage(this)">
+    </div>
+	<!-- Row 7 -->
+    <div class="gallery-row">
+        <img class="gallery-img" src="guimbal5.jpg" alt="Sunset Shore" onclick="toggleImage(this)">
+        <img class="gallery-img" src="bantayanfestival.jpg" alt="Coastal Building" onclick="toggleImage(this)">
+        <img class="gallery-img" src="plaza3.jpg" alt="Breakwater" onclick="toggleImage(this)">
+    </div>
+
+    <div class="border-line"></div>
+
+    <div class="footer">
+        <p>Author: Angelyn Claire Gomez<br>
+        Place: Guimbal, Iloilo, Philippines<br>
+        Year: 2026</p>
+		<p>&copy; 2026 Guimbal Website. All Rights Reserved.</p>
+    </div>
+
+<script>
+let activeImage = null;
+
+function toggleImage(img) {
+    const row = img.parentElement;
+    
+   
+    if (activeImage === img) {
+        img.classList.remove('enlarged');
+        row.classList.remove('smaller');
+        activeImage = null;
+    } 
+    
+    else {
+       
+        if (activeImage) {
+            activeImage.classList.remove('enlarged');
+            activeImage.parentElement.classList.remove('smaller');
+        }
+        
+        
+        img.classList.add('enlarged');
+        row.classList.add('smaller');
+        activeImage = img;
+    }
+}
+</script>
+</body>
+</html>
